@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi there 👋, I'm Janhavi Bhavsar
 
-<!--
-**janhavii4/janhavii4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 3rd-year Computer Engineering student  
+💻 Aspiring Full Stack Developer (MERN) | Java Developer  
 
-Here are some ideas to get you started:
+🔭 **Currently working on:**  
+Building full-stack web applications and improving backend skills  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 **Currently learning:**  
+Java Spring Boot & SQL 🤓  
+
+🛠️ **Tech Stack:**  
+HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, Java, Spring Boot  
+
+🤝 **Looking to:**  
+Collaborate on real-world projects and gain industry experience  
+
+📫 **Reach me at:**  
+janhavi.bhavsar04@gmail.com  
+https://www.linkedin.com/in/janhavi-bhavsar-3a6a95290  
+
+✨ *Focused on building scalable applications and growing as a developer*

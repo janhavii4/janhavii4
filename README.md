@@ -17,6 +17,6 @@ Collaborate on real-world projects and gain industry experience
 
 📫 **Reach me at:**  
 janhavi.bhavsar04@gmail.com  
-https://www.linkedin.com/in/janhavi-bhavsar-3a6a95290  
+https://www.linkedin.com/in/janhavi-bhavsar 
 
 ✨ *Focused on building scalable applications and growing as a developer*

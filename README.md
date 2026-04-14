@@ -7,7 +7,7 @@
 Building full-stack web applications and improving backend skills  
 
 🌱 **Currently learning:**  
-Java Spring Boot & SQL 🤓  
+Java Spring Boot & SQL   
 
 🛠️ **Tech Stack:**  
 HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, Java, Spring Boot  
@@ -19,4 +19,4 @@ Collaborate on real-world projects and gain industry experience
 janhavi.bhavsar04@gmail.com  
 https://www.linkedin.com/in/janhavi-bhavsar 
 
-✨ *Focused on building scalable applications and growing as a developer*
+✨ *Looking for a full-stack or backend internship opportunity (2026)*
